@@ -11,3 +11,11 @@
 # Install from source code
 
 `$mvn clean install -Dmaven.test.skip=true`
+
+# Usage
+
+```java  
+Modules.rejson(replicator);
+Modules.redex(replicator);
+...
+```
